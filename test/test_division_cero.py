@@ -9,4 +9,4 @@ def test_division_por_cero():
 
 @pytest.mark.a_nulo
 def test_coeficientes_nulos():
-    assert raiz_ecuacion_segundo_grado(0, 0, 0) == None
+    assert raiz_ecuacion_segundo_grado(0, 0, 0) == None 

@@ -18,7 +18,7 @@ def test_discriminante_cero():
 @pytest.mark.discriminante
 def test_discriminante_positivo():
     assert raiz_ecuacion_segundo_grado(1, -1, -2) == (2, -1)
-
+ 
 
 @pytest.mark.discriminante
 def test_discriminante_negativo():
